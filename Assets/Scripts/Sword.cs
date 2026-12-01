@@ -1,3 +1,4 @@
+using FMODUnity;
 using UnityEngine;
 
 public abstract class Sword : MonoBehaviour
@@ -8,6 +9,7 @@ public abstract class Sword : MonoBehaviour
     public float swingTime = 0.2f;
     public float coolDown = 0.5f;
     public bool swing;
+    public EventReference swingSound;
 
     private float cd;
     private float rotation;
@@ -30,6 +32,7 @@ public abstract class Sword : MonoBehaviour
             cd = coolDown;
             t = 0f;
             swing = false;
+            RuntimeManager.PlayOneShot(swingSound);
         }
         cd -= Time.deltaTime;
 

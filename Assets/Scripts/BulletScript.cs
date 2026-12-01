@@ -3,7 +3,6 @@ using UnityEngine;
 
 public class BulletScript : BaseProjectile
 {
-
     public float damage = 30f;
     private void Start()
     {

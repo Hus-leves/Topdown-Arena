@@ -1,12 +1,15 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using FMODUnity;
 
 public class PlayerStats : MonoBehaviour, IDamagable
 {
     public float maxHealth = 100f;
     public float health;
     public Image hpImage;
+    public EventReference deathSound;
+    public EventReference playerHurt;
 
 
     public void Start()
@@ -25,8 +28,10 @@ public class PlayerStats : MonoBehaviour, IDamagable
         if (health >= maxHealth)
             health = maxHealth;
         hpImage.fillAmount = health / maxHealth;
+        RuntimeManager.PlayOneShot(playerHurt);
         if (health <= 0f)
         {
+            RuntimeManager.PlayOneShot(deathSound);
             SceneManager.LoadScene("Gameover");
         }
     }

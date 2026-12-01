@@ -1,6 +1,5 @@
+using FMODUnity;
 using UnityEngine;
-using UnityEngine.UI;
-
 
 public abstract class BaseEnemy : MonoBehaviour, IDamagable
 {
@@ -18,6 +17,8 @@ public abstract class BaseEnemy : MonoBehaviour, IDamagable
     public GameObject target;
     public GameObject self;
     public attackType dropdown = new attackType();
+    public EventReference enemyDie;
+    public EventReference enemyHurt;
 
 
     private float hp;
@@ -62,8 +63,10 @@ public abstract class BaseEnemy : MonoBehaviour, IDamagable
     {
         hp -= amount;
         hpBar.transform.localScale = new Vector3(0.245f * (hp / maxHp), 0.3075f, 1f);
+        RuntimeManager.PlayOneShot(enemyHurt);
         if (hp <= 0f)
         {
+            RuntimeManager.PlayOneShot(enemyDie);
             Destroy(gameObject);
         }
     }

@@ -146,8 +146,29 @@ MonoBehaviour:
   target: {fileID: 0}
   self: {fileID: 7559135256072650944}
   dropdown: 1
+  enemyDie:
+    Guid:
+      Data1: 2113395754
+      Data2: 1211814200
+      Data3: -1327087196
+      Data4: 2031191727
+    Path: event:/SFX/Enemy/Death
+  enemyHurt:
+    Guid:
+      Data1: 1007283058
+      Data2: 1247999345
+      Data3: 1145535160
+      Data4: -909463525
+    Path: event:/SFX/Enemy/Hurt
   bulletPrefab: {fileID: 3853429681208320540, guid: 3a198d59b91a40349893ba3ddc96f9d2, type: 3}
   speed: 10
+  bulletSound:
+    Guid:
+      Data1: -786516394
+      Data2: 1152020374
+      Data3: 71613063
+      Data4: 2013688813
+    Path: event:/SFX/Enemy/Shoot
 --- !u!1 &5450708392275596466
 GameObject:
   m_ObjectHideFlags: 0

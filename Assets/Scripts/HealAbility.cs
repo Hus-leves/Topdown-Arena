@@ -1,14 +1,18 @@
+using FMODUnity;
 using System.Collections;
 using UnityEngine;
 
 public class HealAbility : BaseAbility
 {
     public GameObject heal;
+    public EventReference healSound;
+
 
     public override void Activate()
     {
         StartCoroutine(HealAbilityCoroutine());
         IDamagable player = gameObject.GetComponent<IDamagable>();
+        RuntimeManager.PlayOneShot(healSound);
         player.TakeDamage(-50);
     }
 

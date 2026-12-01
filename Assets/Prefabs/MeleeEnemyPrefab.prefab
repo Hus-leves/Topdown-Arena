@@ -559,6 +559,20 @@ MonoBehaviour:
   target: {fileID: 0}
   self: {fileID: 4280767912170091012}
   dropdown: 0
+  enemyDie:
+    Guid:
+      Data1: 2113395754
+      Data2: 1211814200
+      Data3: -1327087196
+      Data4: 2031191727
+    Path: event:/SFX/Enemy/Death
+  enemyHurt:
+    Guid:
+      Data1: 1007283058
+      Data2: 1247999345
+      Data3: 1145535160
+      Data4: -909463525
+    Path: event:/SFX/Enemy/Hurt
 --- !u!1 &7794050409785036326
 GameObject:
   m_ObjectHideFlags: 0
@@ -612,6 +626,13 @@ MonoBehaviour:
   swingTime: 0.3
   coolDown: 0.5
   swing: 0
+  swingSound:
+    Guid:
+      Data1: 217055184
+      Data2: 1251790985
+      Data3: 2063158422
+      Data4: 1515270618
+    Path: event:/SFX/Enemy/MeleeAttack
 --- !u!61 &5521074203749020506
 BoxCollider2D:
   m_ObjectHideFlags: 0

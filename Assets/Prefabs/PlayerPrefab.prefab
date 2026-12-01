@@ -220,6 +220,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9044a96dcaa2c7e47859ea03e090e52f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerSword
+  cam: {fileID: 0}
+  size: 0.5
 --- !u!114 &2256455906003240624
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -237,6 +239,13 @@ MonoBehaviour:
   abilityImage: {fileID: 0}
   objectToInstantiate: {fileID: 5761284688218212036, guid: d2be08b165a20e24082636d69feb8399, type: 3}
   heal: {fileID: 5761284688218212036, guid: d2be08b165a20e24082636d69feb8399, type: 3}
+  healSound:
+    Guid:
+      Data1: -83276612
+      Data2: 1274382038
+      Data3: -1942818124
+      Data4: -264107210
+    Path: event:/SFX/Player/Heal
 --- !u!114 &8278950993409403211
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -255,6 +264,13 @@ MonoBehaviour:
   objectToInstantiate: {fileID: 3072858425053790249, guid: bb6df4de41fa2f2468161ea192d34cdb, type: 3}
   damage: 50
   fireballSpeed: 10
+  fireballSound:
+    Guid:
+      Data1: 1361389802
+      Data2: 1138485067
+      Data3: 188242583
+      Data4: 1372584306
+    Path: event:/SFX/Player/Fireball
 --- !u!114 &1196706995809042372
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -267,9 +283,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3c192d318c748c2499ddc53e84901c6a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
-  maxHealth: 100
-  health: 100
+  maxHealth: 1e+11
+  health: 1e+11
   hpImage: {fileID: 0}
+  deathSound:
+    Guid:
+      Data1: 2088368298
+      Data2: 1091618903
+      Data3: 2024063417
+      Data4: -1171978785
+    Path: event:/SFX/Player/Death
+  playerHurt:
+    Guid:
+      Data1: -1581489700
+      Data2: 1295811989
+      Data3: -649832022
+      Data4: 1563142338
+    Path: event:/SFX/Player/Hurt
 --- !u!1 &2131506193053035746
 GameObject:
   m_ObjectHideFlags: 0
@@ -502,10 +532,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerSword
   damage: 10
   downPos: -50
-  upPos: 360
+  upPos: 180
   swingTime: 0.3
   coolDown: 0.5
   swing: 0
+  swingSound:
+    Guid:
+      Data1: 1353222503
+      Data2: 1224347880
+      Data3: -922477399
+      Data4: 1077101659
+    Path: event:/SFX/Player/SwordSwing
 --- !u!61 &6518973613181140068
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -577,5 +614,5 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 0

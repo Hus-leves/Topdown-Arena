@@ -3,7 +3,6 @@ using UnityEngine;
 
 public class BaseProjectile : MonoBehaviour
 {
-    
     void Start()
     {
         StartCoroutine(Timeout());
